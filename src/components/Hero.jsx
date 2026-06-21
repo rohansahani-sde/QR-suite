@@ -43,7 +43,7 @@ export default function Hero({ onScrollToGenerator, heroDataUrl }) {
       <div ref={blob2Ref} className="gradient-blob w-72 h-72 bg-sage-200 bottom-20 right-10 animate-float-slow" />
       <div ref={blob3Ref} className="gradient-blob w-48 h-48 bg-sage-400 top-1/2 right-1/3 animate-float-slower opacity-20" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center w-full">
         {/* Left */}
         <div className="space-y-8">
           <div className="hero-label section-label w-fit">
@@ -92,7 +92,7 @@ export default function Hero({ onScrollToGenerator, heroDataUrl }) {
         <div className="hero-qr-wrap flex justify-center">
           <div className="relative">
             <div className="absolute inset-0 rounded-4xl bg-gradient-to-br from-sage-300/40 to-sage-500/20 blur-xl scale-110" />
-            <div className="relative card p-8 flex flex-col items-center gap-5 shadow-[0_30px_80px_rgba(92,137,99,0.2)]">
+            <div className="relative card p-6 sm:p-8 flex flex-col items-center gap-5 shadow-[0_30px_80px_rgba(92,137,99,0.2)]">
               <div className="flex items-center gap-2 text-sm font-semibold text-sage-600">
                 <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                 Live Preview
@@ -103,12 +103,12 @@ export default function Hero({ onScrollToGenerator, heroDataUrl }) {
                   id="hero-qr-img"
                   src={heroDataUrl}
                   alt="Live QR code preview"
-                  className="rounded-2xl block"
-                  style={{ width: 280, height: 280, imageRendering: 'pixelated' }}
+                  className="rounded-2xl block w-64 h-64 sm:w-[280px] sm:h-[280px] max-w-full object-contain"
+                  style={{ imageRendering: 'pixelated' }}
                 />
               ) : (
                 /* Skeleton before first render */
-                <div className="rounded-2xl bg-sage-100 animate-pulse flex items-center justify-center" style={{ width: 280, height: 280 }}>
+                <div className="rounded-2xl bg-sage-100 animate-pulse flex items-center justify-center w-64 h-64 sm:w-[280px] sm:h-[280px] max-w-full">
                   <svg width="64" height="64" viewBox="0 0 64 64" fill="none" className="opacity-20">
                     <rect x="4" y="4" width="24" height="24" rx="3" fill="#5c8963" />
                     <rect x="36" y="4" width="24" height="24" rx="3" fill="#5c8963" />

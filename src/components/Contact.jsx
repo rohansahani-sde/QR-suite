@@ -116,10 +116,10 @@ export default function Contact({ navigate }) {
         </p>
       </div>
 
-      <div className="grid lg:grid-cols-5 gap-12 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 items-start">
         {/* Left Side: Contact Information Cards */}
         <div className="lg:col-span-2 space-y-6">
-          <div className="card p-8 relative overflow-hidden bg-white border border-sage-100/60 shadow-[0_8px_30px_rgb(0,0,0,0.06)]">
+          <div className="card p-6 sm:p-8 relative overflow-hidden bg-white border border-sage-100/60 shadow-[0_8px_30px_rgb(0,0,0,0.06)]">
             <div className="absolute -top-24 -left-24 w-48 h-48 rounded-full bg-sage-200/20 blur-2xl pointer-events-none" />
             <div className="relative z-10 space-y-6">
               <h3 className="font-bold text-charcoal text-xl mb-4">Contact Information</h3>
@@ -169,12 +169,12 @@ export default function Contact({ navigate }) {
           </div>
 
           {/* Social Links Card */}
-          <div className="card p-8 bg-sage-50/50 border border-sage-200/40">
+          <div className="card p-6 sm:p-8 bg-sage-50/50 border border-sage-200/40">
             <h3 className="font-bold text-charcoal text-lg mb-4">Connect With Developer</h3>
             <p className="text-charcoal/50 text-sm leading-relaxed mb-6">
               Follow along for updates, view more projects, or connect professionally via GitHub and LinkedIn.
             </p>
-            <div className="flex gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a
                 href="https://github.com/rohansahani-sde"
                 target="_blank"
@@ -225,7 +225,7 @@ export default function Contact({ navigate }) {
               </button>
             </div>
           ) : (
-            <div className="card p-8 bg-white border border-sage-100/60 shadow-[0_8px_30px_rgb(0,0,0,0.06)] relative">
+            <div className="card p-6 sm:p-8 bg-white border border-sage-100/60 shadow-[0_8px_30px_rgb(0,0,0,0.06)] relative">
               <h3 className="font-bold text-charcoal text-xl mb-6">Send a Message</h3>
 
               {status === 'error' && (

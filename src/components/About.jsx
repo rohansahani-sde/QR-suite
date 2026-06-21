@@ -28,7 +28,7 @@ export default function About() {
 
   return (
     <section id="about" ref={ref} className="py-24 px-6 max-w-5xl mx-auto">
-      <div className="card p-12 text-center relative overflow-hidden">
+      <div className="card p-6 sm:p-12 text-center relative overflow-hidden">
         {/* Decorative blobs */}
         <div className="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-sage-200/40 blur-3xl pointer-events-none" />
         <div className="absolute -bottom-20 -left-20 w-64 h-64 rounded-full bg-sage-300/30 blur-3xl pointer-events-none" />

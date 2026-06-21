@@ -49,7 +49,7 @@ export default function QRCustomizer({ options, onUpdate }) {
         Customize
       </h3>
 
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <ColorButton color={options.fgColor} label="Foreground" onChange={(c) => onUpdate({ fgColor: c })} />
         <ColorButton color={options.bgColor} label="Background" onChange={(c) => onUpdate({ bgColor: c })} />
       </div>

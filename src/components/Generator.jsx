@@ -116,7 +116,7 @@ export default function Generator({ qrHook, onQRGenerated }) {
         </p>
       </div>
 
-      <div className="grid lg:grid-cols-5 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
         {/* Left panel — form */}
         <div className="lg:col-span-3 space-y-6">
           {/* Type selector */}
@@ -145,7 +145,7 @@ export default function Generator({ qrHook, onQRGenerated }) {
 
         {/* Right panel — preview + download */}
         <div className="lg:col-span-2 space-y-5 lg:sticky lg:top-28 h-fit">
-          <div className="card p-6 flex flex-col items-center gap-5">
+          <div className="card p-5 sm:p-6 flex flex-col items-center gap-5">
             <div className="flex items-center justify-between w-full">
               <span className="font-bold text-charcoal text-base">QR Preview</span>
               <div className="flex items-center gap-2 text-xs text-sage-600 font-semibold bg-sage-50 px-3 py-1.5 rounded-full">
